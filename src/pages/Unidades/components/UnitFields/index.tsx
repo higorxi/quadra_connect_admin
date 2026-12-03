@@ -101,6 +101,14 @@ export function UnitFields({ methods }: UnitFieldsProps) {
         <Input {...register("bailValue")} placeholder="Opcional" />
       </Field>
 
+      <Field label="Abre às" invalid={!!errors.openTime} errorText={errors.openTime?.message} helperText="Horário de Brasília. Vazio = qualquer horário">
+        <Input {...register("openTime")} type="time" />
+      </Field>
+
+      <Field label="Fecha às" invalid={!!errors.closeTime} errorText={errors.closeTime?.message} helperText="00:00 = meia-noite">
+        <Input {...register("closeTime")} type="time" />
+      </Field>
+
       <Controller
         name="requiresConfirmation"
         control={control}
