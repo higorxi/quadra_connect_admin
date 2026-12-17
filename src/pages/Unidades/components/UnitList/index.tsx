@@ -49,6 +49,15 @@ export function UnitList({ data, isLoading, onEdit, onDelete }: UnitListProps) {
       ),
     },
     {
+      key: "openTime",
+      header: "Funcionamento",
+      cell: (unit) => (
+        <Text color="gray.700">
+          {unit.openTime && unit.closeTime ? `${unit.openTime}–${unit.closeTime}` : "Livre"}
+        </Text>
+      ),
+    },
+    {
       key: "requiresConfirmation",
       header: "Status",
       cell: (unit) => (
