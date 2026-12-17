@@ -16,7 +16,7 @@ Crie um arquivo `.env` na raiz:
 VITE_API_URL=http://localhost:3000
 ```
 
-Se `VITE_API_URL` não for definida, o painel usa `http://localhost:3000`.
+Se `VITE_API_URL` não for definida, o painel usa `http://localhost:3000` em desenvolvimento e `/api` no build de produção. Na Vercel, o `vercel.json` repassa `/api` para a API na AWS Lambda.
 
 ## Executar
 
